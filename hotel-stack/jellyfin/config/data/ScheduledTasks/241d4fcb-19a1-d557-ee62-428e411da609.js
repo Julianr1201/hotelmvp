@@ -1,1 +1,1 @@
-{"StartTimeUtc":"2025-12-09T23:48:36.83033Z","EndTimeUtc":"2025-12-09T23:48:36.9174033Z","Status":"Completed","Name":"Clean Cache Directory","Key":"DeleteCacheFiles","Id":"241d4fcb19a1d557ee62428e411da609"}
+{"StartTimeUtc":"2025-12-19T14:43:09.7498886Z","EndTimeUtc":"2025-12-19T14:43:09.8320481Z","Status":"Completed","Name":"Limpiar directorio cach\u00E9","Key":"DeleteCacheFiles","Id":"241d4fcb19a1d557ee62428e411da609"}

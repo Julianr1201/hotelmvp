@@ -1,1 +1,1 @@
-{"StartTimeUtc":"2025-12-10T16:06:29.0511346Z","EndTimeUtc":"2025-12-10T16:06:29.0794581Z","Status":"Completed","Name":"Limpiar directorio de transcodificado","Key":"DeleteTranscodeFiles","Id":"7d8088c10902f1bf4072ded42437bcfb"}
+{"StartTimeUtc":"2025-12-19T17:05:31.7458988Z","EndTimeUtc":"2025-12-19T17:05:31.8474325Z","Status":"Completed","Name":"Limpiar directorio de transcodificado","Key":"DeleteTranscodeFiles","Id":"7d8088c10902f1bf4072ded42437bcfb"}

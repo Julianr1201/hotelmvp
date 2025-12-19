@@ -1,1 +1,1 @@
-{"StartTimeUtc":"2025-12-09T23:48:36.8265806Z","EndTimeUtc":"2025-12-09T23:48:36.8306568Z","Status":"Completed","Name":"Download missing subtitles","Key":"DownloadSubtitles","Id":"2c66a88bca43e565d7f8099f825478f1"}
+{"StartTimeUtc":"2025-12-19T14:43:08.7942683Z","EndTimeUtc":"2025-12-19T14:43:08.8414029Z","Status":"Completed","Name":"Descargar subt\u00EDtulos faltantes","Key":"DownloadSubtitles","Id":"2c66a88bca43e565d7f8099f825478f1"}

@@ -1,0 +1,50 @@
+detected max file descriptor number: 1048576
+lock engine: pthread robust mutexes
+thunder lock: disabled (you can enable it with --thunder-lock)
+uwsgi socket 0 bound to TCP address 0.0.0.0:8001 fd 3
+Python version: 3.13.6 (main, Aug  7 2025, 17:27:09) [GCC 10.2.1 20210110]
+Python main interpreter initialized at 0x72207e2c99b0
+python threads support enabled
+your server socket listen backlog is limited to 100 connections
+your mercy for graceful operations on workers is 60 seconds
+mapped 274608 bytes (268 KB) for 4 cores
+*** Operational MODE: preforking+threaded ***
+/usr/local/lib/python3.13/site-packages/dj_rest_auth/registration/serializers.py:228: UserWarning: app_settings.USERNAME_REQUIRED is deprecated, use: app_settings.SIGNUP_FIELDS['username']['required']
+  required=allauth_account_settings.USERNAME_REQUIRED,
+/usr/local/lib/python3.13/site-packages/dj_rest_auth/registration/serializers.py:230: UserWarning: app_settings.EMAIL_REQUIRED is deprecated, use: app_settings.SIGNUP_FIELDS['email']['required']
+  email = serializers.EmailField(required=allauth_account_settings.EMAIL_REQUIRED)
+/usr/local/lib/python3.13/site-packages/dj_rest_auth/registration/serializers.py:288: UserWarning: app_settings.EMAIL_REQUIRED is deprecated, use: app_settings.SIGNUP_FIELDS['email']['required']
+  email = serializers.EmailField(required=allauth_account_settings.EMAIL_REQUIRED)
+WSGI app 0 (mountpoint='') ready in 4 seconds on interpreter 0x72207e2c99b0 pid: 9 (default app)
+*** uWSGI is running in multiple interpreter mode ***
+spawned uWSGI master process (pid: 9)
+spawned uWSGI worker 1 (pid: 92, cores: 2)
+spawned uWSGI worker 2 (pid: 94, cores: 2)
+[6e2c56ade051] - pid: 92 172.30.0.5 (-) {32 vars in 553 bytes} [Thu Dec 18 17:45:44 2025] GET /controller/vpn/download-config/afa96d73-a343-4996-b63a-7bf9ab9f0acc/?key=dk72Z3iaS5v5BpNw2blArsoGJX5XrZIC => generated 3890 bytes in 258 msecs (HTTP/1.1 200) 9 headers in 309 bytes (1 switches on core 0)
+[6e2c56ade051] - pid: 92 172.30.0.5 (-) {32 vars in 539 bytes} [Thu Dec 18 17:45:44 2025] GET /controller/vpn/checksum/afa96d73-a343-4996-b63a-7bf9ab9f0acc/?key=dk72Z3iaS5v5BpNw2blArsoGJX5XrZIC => generated 32 bytes in 2 msecs (HTTP/1.1 200) 8 headers in 235 bytes (1 switches on core 1)
+[6e2c56ade051] - pid: 94 172.30.0.5 (-) {32 vars in 539 bytes} [Thu Dec 18 17:46:00 2025] GET /controller/vpn/checksum/afa96d73-a343-4996-b63a-7bf9ab9f0acc/?key=dk72Z3iaS5v5BpNw2blArsoGJX5XrZIC => generated 32 bytes in 241 msecs (HTTP/1.1 200) 8 headers in 235 bytes (1 switches on core 0)
+Invalid HTTP_HOST header: '192.168.1.231'. You may need to add '192.168.1.231' to ALLOWED_HOSTS.
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.13/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/usr/local/lib/python3.13/site-packages/django/utils/deprecation.py", line 119, in __call__
+    response = self.process_request(request)
+  File "/usr/local/lib/python3.13/site-packages/django/middleware/common.py", line 48, in process_request
+    host = request.get_host()
+  File "/usr/local/lib/python3.13/site-packages/django/http/request.py", line 202, in get_host
+    raise DisallowedHost(msg)
+django.core.exceptions.DisallowedHost: Invalid HTTP_HOST header: '192.168.1.231'. You may need to add '192.168.1.231' to ALLOWED_HOSTS.
+
+[6e2c56ade051] - ERROR, time: [2025-12-18 17:46:03,707],process: 94, thread: 125483593492224
+Invalid HTTP_HOST header: '192.168.1.231'. You may need to add '192.168.1.231' to ALLOWED_HOSTS.
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.13/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/usr/local/lib/python3.13/site-packages/django/utils/deprecation.py", line 119, in __call__
+    response = self.process_request(request)
+  File "/usr/local/lib/python3.13/site-packages/django/middleware/common.py", line 48, in process_request
+    host = request.get_host()
+  File "/usr/local/lib/python3.13/site-packages/django/http/request.py", line 202, in get_host
+    raise DisallowedHost(msg)
+django.core.exceptions.DisallowedHost: Invalid HTTP_HOST header: '192.168.1.231'. You may need to add '192.168.1.231' to ALLOWED_HOSTS.
+[6e2c56ade051] - pid: 94 172.30.0.1 (-) {38 vars in 625 bytes} [Thu Dec 18 17:46:03 2025] GET /controller/checksum/e63e38f4-dd4d-40d1-b892-0e46eef8b37f/?key=544e410a17d964d78da20004fe728fdc => generated 86693 bytes in 24 msecs (HTTP/2.0 400) 5 headers in 186 bytes (1 switches on core 1)

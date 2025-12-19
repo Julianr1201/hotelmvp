@@ -1,1 +1,1 @@
-{"StartTimeUtc":"2025-12-09T23:48:36.8315705Z","EndTimeUtc":"2025-12-09T23:48:37.0158924Z","Status":"Completed","Name":"Media Segment Scan","Key":"TaskExtractMediaSegments","Id":"f861734dd71b37f9482b52a820e39013"}
+{"StartTimeUtc":"2025-12-19T14:44:06.4218258Z","EndTimeUtc":"2025-12-19T14:44:06.4670245Z","Status":"Completed","Name":"Escaneo de segmentos de medios","Key":"TaskExtractMediaSegments","Id":"f861734dd71b37f9482b52a820e39013"}

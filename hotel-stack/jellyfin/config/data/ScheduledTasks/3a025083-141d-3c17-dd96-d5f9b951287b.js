@@ -1,1 +1,1 @@
-{"StartTimeUtc":"2025-12-10T16:06:29.0429386Z","EndTimeUtc":"2025-12-10T16:06:29.0503912Z","Status":"Completed","Name":"Limpieza de colecciones y listas de reproducci\u00F3n","Key":"CleanCollectionsAndPlaylists","Id":"3a025083141d3c17dd96d5f9b951287b"}
+{"StartTimeUtc":"2025-12-19T17:05:31.630421Z","EndTimeUtc":"2025-12-19T17:05:31.6538075Z","Status":"Completed","Name":"Limpieza de colecciones y listas de reproducci\u00F3n","Key":"CleanCollectionsAndPlaylists","Id":"3a025083141d3c17dd96d5f9b951287b"}

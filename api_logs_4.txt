@@ -1,0 +1,50 @@
+Invalid HTTP_HOST header: '192.168.1.231'. You may need to add '192.168.1.231' to ALLOWED_HOSTS.
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.13/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/usr/local/lib/python3.13/site-packages/django/utils/deprecation.py", line 119, in __call__
+    response = self.process_request(request)
+  File "/usr/local/lib/python3.13/site-packages/django/middleware/common.py", line 48, in process_request
+    host = request.get_host()
+  File "/usr/local/lib/python3.13/site-packages/django/http/request.py", line 202, in get_host
+    raise DisallowedHost(msg)
+django.core.exceptions.DisallowedHost: Invalid HTTP_HOST header: '192.168.1.231'. You may need to add '192.168.1.231' to ALLOWED_HOSTS.
+
+[6e2c56ade051] - ERROR, time: [2025-12-18 20:42:23,891],process: 94, thread: 125483593492224
+Invalid HTTP_HOST header: '192.168.1.231'. You may need to add '192.168.1.231' to ALLOWED_HOSTS.
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.13/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/usr/local/lib/python3.13/site-packages/django/utils/deprecation.py", line 119, in __call__
+    response = self.process_request(request)
+  File "/usr/local/lib/python3.13/site-packages/django/middleware/common.py", line 48, in process_request
+    host = request.get_host()
+  File "/usr/local/lib/python3.13/site-packages/django/http/request.py", line 202, in get_host
+    raise DisallowedHost(msg)
+django.core.exceptions.DisallowedHost: Invalid HTTP_HOST header: '192.168.1.231'. You may need to add '192.168.1.231' to ALLOWED_HOSTS.
+[6e2c56ade051] - pid: 94 172.30.0.1 (-) {38 vars in 599 bytes} [Thu Dec 18 20:42:23 2025] GET /controller/checksum/e63e38f4-dd4d-40d1-b892-0e46eef8b37f/?key=simplekey1234567890 => generated 86576 bytes in 19 msecs (HTTP/1.1 400) 5 headers in 186 bytes (1 switches on core 1)
+Invalid HTTP_HOST header: '192.168.1.231'. You may need to add '192.168.1.231' to ALLOWED_HOSTS.
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.13/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/usr/local/lib/python3.13/site-packages/django/utils/deprecation.py", line 119, in __call__
+    response = self.process_request(request)
+  File "/usr/local/lib/python3.13/site-packages/django/middleware/common.py", line 48, in process_request
+    host = request.get_host()
+  File "/usr/local/lib/python3.13/site-packages/django/http/request.py", line 202, in get_host
+    raise DisallowedHost(msg)
+django.core.exceptions.DisallowedHost: Invalid HTTP_HOST header: '192.168.1.231'. You may need to add '192.168.1.231' to ALLOWED_HOSTS.
+
+[6e2c56ade051] - ERROR, time: [2025-12-18 20:42:54,066],process: 92, thread: 125483593492224
+Invalid HTTP_HOST header: '192.168.1.231'. You may need to add '192.168.1.231' to ALLOWED_HOSTS.
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.13/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/usr/local/lib/python3.13/site-packages/django/utils/deprecation.py", line 119, in __call__
+    response = self.process_request(request)
+  File "/usr/local/lib/python3.13/site-packages/django/middleware/common.py", line 48, in process_request
+    host = request.get_host()
+  File "/usr/local/lib/python3.13/site-packages/django/http/request.py", line 202, in get_host
+    raise DisallowedHost(msg)
+django.core.exceptions.DisallowedHost: Invalid HTTP_HOST header: '192.168.1.231'. You may need to add '192.168.1.231' to ALLOWED_HOSTS.
+[6e2c56ade051] - pid: 92 172.30.0.1 (-) {38 vars in 599 bytes} [Thu Dec 18 20:42:54 2025] GET /controller/checksum/e63e38f4-dd4d-40d1-b892-0e46eef8b37f/?key=simplekey1234567890 => generated 86576 bytes in 16 msecs (HTTP/1.1 400) 5 headers in 186 bytes (1 switches on core 1)
