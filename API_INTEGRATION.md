@@ -1,6 +1,9 @@
 # API Integration Guide (Next.js Portal)
 
-This guide documents the integration between the External Captive Portal (Next.js) and OpenWISP/RADIUS.
+> **LEGACY (OpenWISP + CoovaChilli + RADIUS).**  
+> Producción actual: solo router Nodogsplash + portal Vercel. Ver `docs/WIFI_PRODUCCION_RUNBOOK.md` y en el repo landing `docs/WIFI_ACCESS_SYSTEM.md`.
+
+This guide documents the (legacy) integration between the External Captive Portal (Next.js) and OpenWISP/RADIUS.
 
 ## 1. Parameters Sent by AP (UAM)
 
